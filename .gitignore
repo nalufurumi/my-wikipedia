@@ -1,0 +1,5 @@
+dist/
+.openai/hosting.json
+.dev.vars*
+.env*
+.wrangler/
